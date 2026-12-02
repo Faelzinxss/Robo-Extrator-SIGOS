@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Extrator SIGOS",
+  "version": "0.3.8",
+  "description": "Exporta as respostas de Baixa dos Servicos Encerrados para Excel.",
+  "action": { "default_title": "Extrator SIGOS" },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://api.SEU-SIGOS.com.br/*",
+    "https://www.SEU-SIGOS.com.br/*",
+    "https://*.SEU-SIGOS.com.br/*",
+    "https://*.blob.core.windows.net/*"
+  ],
+  "background": { "service_worker": "background.js" }
+}
